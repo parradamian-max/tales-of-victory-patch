@@ -1,0 +1,3 @@
+system/l2.ini|1
+system/npcname-e.dat|1
+system/itemname-e.dat|1
